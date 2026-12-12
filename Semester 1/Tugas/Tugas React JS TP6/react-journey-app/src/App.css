@@ -1,0 +1,93 @@
+.app {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 24px;
+  font-family: system-ui, sans-serif;
+}
+
+.student-list,
+.candidates {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+}
+
+.student-profile {
+  padding: 12px;
+}
+
+.candidate-card,
+.student-list .student-profile {
+  border: 2px solid #ddd;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.candidate-card {
+  padding: 16px;
+  text-align: center;
+}
+
+/* Border emas untuk kandidat yang memimpin */
+.candidate-leading {
+  border-color: gold;
+  box-shadow: 0 0 0 3px rgba(255, 215, 0, 0.3);
+}
+
+.vote-count {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.vote-actions {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+}
+
+button {
+  padding: 8px 16px;
+  border: 1px solid #999;
+  border-radius: 8px;
+  background: #f4f4f4;
+  cursor: pointer;
+}
+
+/* Tombol Vote jadi primary */
+.vote-actions button:first-child {
+  background: #3b63e8;
+  border-color: #3b63e8;
+  color: #fff;
+}
+
+/* Hover hanya untuk tombol yang aktif */
+button:hover:not(:disabled) {
+  filter: brightness(0.92);
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.vote-bar {
+  height: 20px;
+  margin: 24px 0 16px;
+  border-radius: 10px;
+  background: #e8b84b;
+  overflow: hidden;
+}
+
+.vote-bar-fill {
+  height: 100%;
+  background: #3b63e8;
+  transition: width 0.3s ease;
+}
+
+.vote-summary {
+  text-align: center;
+}
+
+.vote-status {
+  font-weight: bold;
+}

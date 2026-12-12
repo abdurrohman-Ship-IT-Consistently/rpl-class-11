@@ -1,0 +1,7 @@
+# Catatan penggunaan AI
+
+| Tahap | Prompt yang saya pakai | Hasil / masalah | Perubahan saya | Cara saya menguji |
+|---|---|---|---|---|
+| 1. Rancangan & setup | Menyusun draf `DESIGN.md` dan menyiapkan proyek Vite + React + Tailwind CSS untuk Habit Tracker | Mendapat struktur rute, model data `habit`, dan alur state lifting yang jelas | Menempatkan `DESIGN.md` di root repo dan memeriksa `package.json` agar sesuai stack kelas | Menjalankan `npm run dev` dan memastikan halaman awal tampil tanpa error |
+| 2. Data, hook & CRUD | Membuat `initialHabits.js`, hook `useLocalStorage.js`, komponen reusable, serta handler CRUD di `App.jsx` | State bersama di `App.jsx` memperbarui array tanpa mutasi langsung dan menyimpannya ke `localStorage` | Menghubungkan seluruh rute ke halaman asli dan merapikan handler edit/hapus/target mingguan | Menambah, mengedit, membatalkan/mengonfirmasi hapus, lalu me-refresh browser |
+| 3. Dashboard, Explore & UI/UX | Membuat `DashboardPage.jsx` (3 `StatCard` + Chart.js), `ExplorePage.jsx` (`filter()` + `fetch()`), `DetailPage.jsx` (`find()`), serta penyempurnaan UI/UX & `AboutPage.jsx` | Grafik, filter, detail, loading/error API, dan tampilan kartu/progress bar berjalan sesuai rancangan | Menambahkan tombol reset filter saat hasil kosong, fallback ID tidak ada, serta styling responsif | Menguji filter kosong, ID tidak valid, mode error/offline API, ponsel & desktop, serta `npm run build` |
